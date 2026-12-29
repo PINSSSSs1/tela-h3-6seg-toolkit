@@ -22,7 +22,8 @@ ComfyUI-TelaSeqMonitor/      # ComfyUI 插件
 
 ## 适用条件
 
-- **本配置只适用于 AVX1（无 AVX2）的 CPU + sm_75 的显卡**（实测 Xeon E5-2690 v2 / RTX 2060 6G）；其它指令集 / 显卡架构（sm_86、sm_89、sm_120 等）没验证过
+- CPU 需要支持 **AVX（AVX1）**（实测机是 Xeon E5-2690 v2，只有 AVX1、无 AVX2）；AVX2 的 CPU 向下兼容 AVX，应该也能跑（未实测），更老的无 AVX 的 CPU 不行
+- 显卡架构 **sm_75**（实测 RTX 2060 6G）；其它架构（sm_86、sm_89、sm_120 等）没验证过
 - 6 GB 级显存 + 32 GB 内存，ComfyUI + Mie-Tela + Tela 0.5.25
 - 6 段续接工作流：A 段生成 + B–F 段回放，最后 1178 帧统一解码
 
