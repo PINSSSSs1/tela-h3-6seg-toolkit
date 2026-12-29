@@ -26,6 +26,12 @@ ComfyUI-TelaSeqMonitor/      # ComfyUI 插件
 - 6 GB 级显存 + 32 GB 内存，ComfyUI + Mie-Tela + Tela 0.5.25
 - 6 段续接工作流：A 段生成 + B–F 段回放，最后 1178 帧统一解码
 
+## 配套的 Tela sm_75 构建
+
+对应的 Tela 可执行文件用 fork 里 Actions 编的 Windows sm_75 产物（artifact 名 `tela-windows-x86_64-cu134-sm75`，约 434 MB）：
+https://github.com/PINSSSSs1/tela/actions/runs/50519832865/artifacts/17323330479
+（下载需登录 GitHub 账号）
+
 ## 用法
 
 1. `ComfyUI-TelaSeqMonitor/` 整个文件夹放进 `ComfyUI/custom_nodes/`，重启 ComfyUI。
