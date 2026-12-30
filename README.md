@@ -49,3 +49,13 @@ https://github.com/PINSSSSs1/tela/actions/runs/50519832865/artifacts/17323330479
 - 预编码 bat 开头会 POST `/free`，会停掉正在干活的 Tela worker —— **任务跑着的时候不要按**。
 - 缓存只是加速：提示词 / 参考图 / 尺寸变了指纹对不上，会自动回退原编码路径（慢一点，但不会出错）。
 - 加了新节点后要重启一次 ComfyUI 才会加载。
+
+## 来源与致谢
+
+本仓库只是给别人的项目打补丁 / 加外挂的小工具，本体不是我们的：
+
+- **Tela**（推理引擎，上游）：https://github.com/sfumato-ai/tela ——本仓库配套的 sm_75 构建见上方 artifact（0.5.25 自编译）
+- **ComfyUI-Mie-Tela**（把 Tela 接进 ComfyUI 的节点插件，MIT）：https://github.com/MieMieeeee/ComfyUI-Mie-Tela
+- **ComfyUI**：https://github.com/comfyanonymous/ComfyUI
+
+`ComfyUI-TelaSeqMonitor` 是挂在 Mie-Tela 上的附加插件（不改原插件文件，只运行时打补丁）；`preencode` 脚本调用的是 ComfyUI 的文本编码器接口。
